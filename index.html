@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+</head>
+<body>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <ul>
+            <li><a href="#banner">Início</a></li>
+            <li><a href="#conteudos">Conteúdos</a></li>
+            <li><a href="#rodape">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Seção de destaque -->
+    <section id="banner">
+        <h1>Agrinho 2026</h1>
+        <h2>Agro Forte, Futuro Sustentável</h2>
+        <p>
+            Descubra como a programação e a tecnologia estão transformando o campo e a cidade, criando soluções inovadoras que melhoram a qualidade de vida da população e promovem o desenvolvimento sustentável.
+        </p>
+    </section>
+
+    <!-- Seção de conteúdos -->
+    <section id="conteudos">
+        <h2>Explorando Tecnologia e Inovação</h2>
+        <div>
+
+            <!-- Card 1: Programação e Inovação -->
+            <article>
+                <h3>Programação e Inovação</h3>
+                <p>
+                    A programação permite criar aplicativos, sistemas e soluções tecnológicas que resolvem problemas do dia a dia, desde a gestão de recursos até a otimização de processos, tornando o mundo mais eficiente e sustentável.
+                </p>
+            </article>
+
+            <!-- Card 2: Tecnologia no Campo -->
+            <article>
+                <h3>Tecnologia no Campo</h3>
+                <p>
+                    A tecnologia no campo inclui automação de máquinas, monitoramento de culturas com sensores e drones, análise de dados agrícolas e ferramentas inteligentes que aumentam a produtividade e reduzem impactos ambientais.
+                </p>
+            </article>
+
+            <!-- Card 3: Conexão entre Campo e Cidade -->
+            <article>
+                <h3>Conexão entre Campo e Cidade</h3>
+                <p>
+                    Sistemas digitais e plataformas online fortalecem a integração entre produtores rurais e consumidores urbanos, facilitando o acesso a alimentos frescos, promovendo comércio justo e incentivando práticas sustentáveis.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <h2>Sobre o Projeto</h2>
+        <p>
+            Agrinho 2026 é uma iniciativa da SEED-PR para incentivar estudantes a explorarem a relação entre tecnologia, inovação e sustentabilidade.
+        </p>
+        <p>
+            Desenvolvedores: Equipe de Programação do Ensino Médio
+        </p>
+        <p>
+            Siga-nos nas redes sociais:
+            <a href="#">Facebook</a> |
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a>
+        </p>
+        <p>
+            Contato: <a href="mailto:contato@agrinho2026.com.br">contato@agrinho2026.com.br</a>
+        </p>
+    </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+
+<style>
+    :root{
+        /* Cor principal escolhida */
+        --cor-principal: #2E8B57;
+        --cor-principal-clara: #4CAF7A;
+        --cor-principal-escura: #1F5F3C;
+
+        /* Cores complementares e neutras */
+        --cor-destaque: #F4B860;
+        --cor-fundo: #F8FAF8;
+        --cor-card: #FFFFFF;
+        --cor-texto: #2D3436;
+        --cor-texto-suave: #5F6B6D;
+        --cor-borda: #DDE5DF;
+
+        --sombra: 0 4px 16px rgba(0,0,0,0.08);
+        --raio: 16px;
+    }
+
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--cor-fundo);
+        color: var(--cor-texto);
+        line-height:1.7;
+    }
+
+    .container{
+        width:min(1100px, 90%);
+        margin:auto;
+    }
+
+    /* MENU */
+
+    header{
+        background:white;
+        position:sticky;
+        top:0;
+        z-index:100;
+        border-bottom:1px solid var(--cor-borda);
+    }
+
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:1rem 0;
+    }
+
+    .logo{
+        font-size:1.3rem;
+        font-weight:bold;
+        color:var(--cor-principal);
+    }
+
+    .menu{
+        display:flex;
+        gap:1.5rem;
+        list-style:none;
+    }
+
+    .menu a{
+        text-decoration:none;
+        color:var(--cor-texto);
+        font-weight:600;
+    }
+
+    .menu a:hover{
+        color:var(--cor-principal);
+    }
+
+    /* BANNER */
+
+    .banner{
+        padding:5rem 0;
+        text-align:center;
+        background:linear-gradient(
+            135deg,
+            var(--cor-principal),
+            var(--cor-principal-clara)
+        );
+        color:white;
+    }
+
+    .banner h1{
+        font-size:clamp(2rem, 5vw, 4rem);
+        margin-bottom:1rem;
+    }
+
+    .banner h2{
+        font-size:clamp(1.1rem, 2vw, 1.6rem);
+        font-weight:normal;
+        margin-bottom:1.5rem;
+    }
+
+    .banner p{
+        max-width:800px;
+        margin:auto;
+        font-size:1.1rem;
+    }
+
+    /* CONTEÚDOS */
+
+    .conteudos{
+        padding:4rem 0;
+    }
+
+    .titulo-secao{
+        text-align:center;
+        margin-bottom:3rem;
+    }
+
+    .titulo-secao h2{
+        font-size:2rem;
+        color:var(--cor-principal-escura);
+        margin-bottom:0.5rem;
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(3, 1fr);
+        gap:2rem;
+    }
+
+    .card{
+        background:var(--cor-card);
+        padding:2rem;
+        border-radius:var(--raio);
+        box-shadow:var(--sombra);
+        border-top:6px solid var(--cor-principal);
+    }
+
+    .card h3{
+        margin-bottom:1rem;
+        color:var(--cor-principal-escura);
+    }
+
+    .card p{
+        color:var(--cor-texto-suave);
+    }
+
+    /* RODAPÉ */
+
+    footer{
+        background:var(--cor-principal-escura);
+        color:white;
+        padding:3rem 0;
+    }
+
+    .footer-grid{
+        display:grid;
+        grid-template-columns:repeat(3, 1fr);
+        gap:2rem;
+    }
+
+    footer h3{
+        margin-bottom:1rem;
+        color:var(--cor-destaque);
+    }
+
+    footer a{
+        color:white;
+        text-decoration:none;
+    }
+
+    footer a:hover{
+        text-decoration:underline;
+    }
+
+    .copyright{
+        text-align:center;
+        margin-top:2rem;
+        padding-top:1rem;
+        border-top:1px solid rgba(255,255,255,0.2);
+    }
+
+    /* RESPONSIVIDADE */
+
+    @media (max-width: 900px){
+
+        .cards{
+            grid-template-columns:1fr 1fr;
+        }
+
+        .footer-grid{
+            grid-template-columns:1fr;
+        }
+    }
+
+    @media (max-width: 700px){
+
+        nav{
+            flex-direction:column;
+            gap:1rem;
+        }
+
+        .menu{
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .cards{
+            grid-template-columns:1fr;
+        }
+
+        .banner{
+            padding:4rem 1rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">Agrinho 2026</div>
+
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#conteudos">Conteúdos</a></li>
+                <li><a href="#rodape">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="banner" id="inicio">
+    <div class="container">
+        <h1>Agro Forte, Futuro Sustentável</h1>
+
+        <h2>
+            Tecnologia, programação e inovação conectando o campo e a cidade
+        </h2>
+
+        <p>
+            O Agrinho 2026 destaca a importância da programação na criação de
+            soluções inteligentes para melhorar a qualidade de vida das pessoas,
+            fortalecer a produção agrícola e promover o desenvolvimento
+            sustentável. Com tecnologia e criatividade, estudantes podem ajudar
+            a construir um futuro mais equilibrado entre produção e preservação
+            ambiental.
+        </p>
+    </div>
+</section>
+
+<section class="conteudos" id="conteudos">
+    <div class="container">
+
+        <div class="titulo-secao">
+            <h2>Tecnologia para Transformar o Futuro</h2>
+            <p>
+                Conheça como a inovação digital contribui para uma sociedade mais sustentável.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <article class="card">
+                <h3>Programação e Inovação</h3>
+
+                <p>
+                    A programação permite desenvolver aplicativos, sistemas e
+                    plataformas capazes de solucionar problemas do cotidiano.
+                    Desde a gestão inteligente de recursos até ferramentas para
+                    educação, saúde e mobilidade, o conhecimento em tecnologia
+                    abre caminhos para a inovação sustentável.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Tecnologia no Campo</h3>
+
+                <p>
+                    Sensores, drones, inteligência artificial e sistemas de
+                    monitoramento ajudam agricultores a acompanhar plantações,
+                    reduzir desperdícios e aumentar a produtividade. O uso de
+                    dados torna a agricultura mais eficiente e responsável com o
+                    meio ambiente.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Conexão entre Campo e Cidade</h3>
+
+                <p>
+                    Plataformas digitais aproximam produtores rurais e
+                    consumidores, facilitando a comercialização de alimentos,
+                    melhorando a logística e fortalecendo a economia local. A
+                    tecnologia cria uma rede de colaboração que beneficia toda a
+                    sociedade.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<footer id="rodape">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Sobre o Projeto</h3>
+                <p>
+                    Site desenvolvido com base no tema do Agrinho 2026,
+                    valorizando a integração entre tecnologia, inovação e
+                    sustentabilidade.
+                </p>
+            </div>
+
+            <div>
+                <h3>Desenvolvedores</h3>
+                <p>Equipe de Programação do Ensino Médio</p>
+                <p>Projeto Educacional SEED-PR</p>
+            </div>
+
+            <div>
+                <h3>Contato e Redes</h3>
+                <p><a href="#">Instagram</a></p>
+                <p><a href="#">Facebook</a></p>
+                <p><a href="#">LinkedIn</a></p>
+                <p><a href="mailto:contato@agrinho2026.com">contato@agrinho2026.com</a></p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 - Projeto Agrinho | Tecnologia para um futuro sustentável.</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+
+<style>
+:root{
+    --cor-principal:#2E8B57;
+    --cor-principal-clara:#4CAF7A;
+    --cor-principal-escura:#1F5F3C;
+    --cor-destaque:#F4B860;
+    --cor-fundo:#F8FAF8;
+    --cor-card:#fff;
+    --cor-texto:#2D3436;
+    --cor-texto-suave:#5F6B6D;
+    --cor-borda:#DDE5DF;
+    --sombra:0 4px 16px rgba(0,0,0,.08);
+    --raio:16px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--cor-fundo);
+    color:var(--cor-texto);
+    line-height:1.6;
+}
+
+/* NAV */
+header{
+    background:#fff;
+    position:sticky;
+    top:0;
+    border-bottom:1px solid var(--cor-borda);
+    z-index:100;
+}
+
+.container{
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 0;
+}
+
+.logo{
+    font-weight:bold;
+    color:var(--cor-principal);
+    font-size:1.2rem;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:1.2rem;
+}
+
+.menu a{
+    text-decoration:none;
+    color:var(--cor-texto);
+    font-weight:600;
+}
+
+.menu a:hover{color:var(--cor-principal)}
+
+/* BANNER */
+.banner{
+    text-align:center;
+    padding:5rem 1rem;
+    background:linear-gradient(135deg,var(--cor-principal),var(--cor-principal-clara));
+    color:white;
+}
+
+.banner h1{font-size:clamp(2rem,5vw,3.5rem)}
+.banner h2{font-weight:400;margin:1rem 0}
+
+.btn{
+    margin-top:1.5rem;
+    padding:.9rem 1.5rem;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    background:var(--cor-destaque);
+    color:#000;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:2rem;
+    margin-top:2rem;
+}
+
+.card{
+    background:#fff;
+    padding:2rem;
+    border-radius:var(--raio);
+    box-shadow:var(--sombra);
+    border-top:5px solid var(--cor-principal);
+}
+
+/* FOOTER */
+footer{
+    background:var(--cor-principal-escura);
+    color:white;
+    padding:3rem 0;
+    margin-top:3rem;
+}
+
+/* MODAL */
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:1rem;
+}
+
+.modal{
+    background:#fff;
+    width:100%;
+    max-width:420px;
+    border-radius:20px;
+    padding:2rem;
+    text-align:center;
+    box-shadow:var(--sombra);
+    animation:pop .25s ease;
+}
+
+.modal .icon{
+    font-size:3rem;
+    color:var(--cor-principal);
+    margin-bottom:1rem;
+}
+
+.modal h3{
+    margin-bottom:1rem;
+}
+
+.modal button{
+    margin-top:1.5rem;
+    padding:.7rem 1.2rem;
+    border:none;
+    border-radius:20px;
+    background:var(--cor-principal);
+    color:white;
+    cursor:pointer;
+}
+
+@keyframes pop{
+    from{transform:scale(.8);opacity:0}
+    to{transform:scale(1);opacity:1}
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+    .cards{grid-template-columns:1fr 1fr;}
+}
+
+@media(max-width:700px){
+    .cards{grid-template-columns:1fr;}
+    nav{flex-direction:column;gap:1rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Agrinho 2026</div>
+<ul class="menu">
+<li><a href="#inicio">Início</a></li>
+<li><a href="#conteudos">Conteúdos</a></li>
+<li><a href="#rodape">Contato</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="banner" id="inicio">
+<div class="container">
+<h1>Agro Forte, Futuro Sustentável</h1>
+<h2>Tecnologia e inovação conectando campo e cidade</h2>
+
+<button class="btn" onclick="abrirModal()">
+Conheça nossos serviços
+</button>
+</div>
+</section>
+
+<section class="conteudos container" id="conteudos">
+
+<div class="cards">
+
+<div class="card">
+<h3>Programação e Inovação</h3>
+<p>Criação de soluções tecnológicas para problemas do cotidiano.</p>
+</div>
+
+<div class="card">
+<h3>Tecnologia no Campo</h3>
+<p>Uso de sensores, drones e dados para aumentar produtividade.</p>
+</div>
+
+<div class="card">
+<h3>Conexão Campo-Cidade</h3>
+<p>Integração digital entre produtores e consumidores.</p>
+</div>
+
+</div>
+</section>
+
+<footer id="rodape">
+<div class="container">
+<p>Projeto Agrinho 2026 - SEED/PR</p>
+</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+<div class="modal">
+<div class="icon">✔</div>
+<h3>Solicitação em andamento</h3>
+<p>Sua solicitação foi recebida e está sendo processada com sucesso.</p>
+
+<button onclick="fecharModal()">OK</button>
+</div>
+</div>
+
+<script>
+function abrirModal(){
+    document.getElementById("modal").style.display = "flex";
+}
+
+function fecharModal(){
+    document.getElementById("modal").style.display = "none";
+}
+
+// fechar clicando fora do modal
+document.getElementById("modal").addEventListener("click", function(e){
+    if(e.target === this){
+        fecharModal();
+    }
+});
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root{
+    --cor-principal:#2E8B57;
+    --cor-secundaria:#4CAF7A;
+    --cor-destaque:#F4B860;
+}
+
+body{
+    font-family: 'Arial', sans-serif;
+}
+
+/* Customizações do carrossel */
+.carousel-item{
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+}
+
+/* Cards */
+.card{
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Botões principais */
+.btn-principal{
+    background-color: var(--cor-principal);
+    color:white;
+}
+
+.btn-principal:hover{
+    background-color: var(--cor-secundaria);
+}
+
+/* Rodapé */
+footer{
+    background-color: var(--cor-principal);
+    color:white;
+}
+footer a{
+    color:white;
+    text-decoration:none;
+}
+footer a:hover{
+    text-decoration:underline;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-success" href="#">Agrinho 2026</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#conteudos">Conteúdos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rodape">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Seção de Destaque com Carrossel -->
+<section id="inicio" class="py-5 bg-light">
+<div class="container">
+  <div id="carouselDestaque" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image: url('https://source.unsplash.com/1200x400/?farm,technology');">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <h3>Agro Forte, Futuro Sustentável</h3>
+          <p>Explorando tecnologia e inovação no campo e na cidade.</p>
+        </div>
+      </div>
+      <div class="carousel-item" style="background-image: url('https://source.unsplash.com/1200x400/?sustainability,farm');">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <h3>Programação e Inovação</h3>
+          <p>Transformando ideias em soluções digitais sustentáveis.</p>
+        </div>
+      </div>
+      <div class="carousel-item" style="background-image: url('https://source.unsplash.com/1200x400/?city,agriculture');">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <h3>Conexão Campo e Cidade</h3>
+          <p>Integração inteligente entre produtores e consumidores.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaque" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaque" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</div>
+</section>
+
+<!-- Conteúdos -->
+<section id="conteudos" class="py-5">
+<div class="container">
+  <h2 class="text-center mb-4 text-success">Tecnologia e Sustentabilidade</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-code-slash display-4 text-success mb-3"></i>
+          <h5 class="card-title">Programação e Inovação</h5>
+          <p class="card-text">Desenvolvendo soluções digitais que facilitam o dia a dia e promovem inovação sustentável.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-gear-fill display-4 text-success mb-3"></i>
+          <h5 class="card-title">Tecnologia no Campo</h5>
+          <p class="card-text">Sensores, drones e dados inteligentes aumentam produtividade e reduzem impactos ambientais.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-building display-4 text-success mb-3"></i>
+          <h5 class="card-title">Conexão Campo-Cidade</h5>
+          <p class="card-text">Plataformas digitais fortalecem a integração entre produtores e consumidores urbanos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Rodapé -->
+<footer id="rodape" class="py-4 mt-5">
+<div class="container">
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <h5>Sobre o Projeto</h5>
+      <p>Agrinho 2026 incentiva estudantes a explorar a relação entre tecnologia, inovação e sustentabilidade.</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <h5>Desenvolvedores</h5>
+      <p>Equipe de Programação do Ensino Médio | SEED-PR</p>
+    </div>
+    <div class="col-md-4 mb-3">
+      <h5>Redes Sociais</h5>
+      <a href="#"><i class="bi bi-instagram me-2"></i>Instagram</a><br>
+      <a href="#"><i class="bi bi-facebook me-2"></i>Facebook</a><br>
+      <a href="#"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
+    </div>
+  </div>
+  <hr class="bg-light">
+  <p class="text-center mb-0">© 2026 - Projeto Agrinho | Tecnologia para um futuro sustentável</p>
+</div>
+</footer>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
